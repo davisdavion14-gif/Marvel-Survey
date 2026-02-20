@@ -1,0 +1,49 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Marvel Survey</h1>
+    <p id="description">Thank you for taking the time to fill out this survey!</p>
+    <form id="survey-form">
+      <label id="name-label" for="name">Name</label>
+      <input id="name" required type="text" placeholder="Enter your name">
+
+      <label id="email-label" for="email">Email</label>
+      <input id="email" required type="email" placeholder="Enter your email">
+
+      <label id="number-label" for="number">Age</label>
+      <input id="number" type="number" min="16" max="99" placeholder="Age">
+
+      <p id="question">Who is your favorite marvel superhero?</p>
+      <select id="dropdown">
+        <option value="spider-man">Spider Man</option>
+        <option value="iron-man">Iron Man</option>
+        <option value="captain-america">Captain America</option>
+        <option value="wolverine">Wolverine</option>
+        <option value="black-panther">Black Panther</option>
+      </select>
+
+      <p id="question">Would you like to know more about marvel characters and the story?</p>
+      <label><input type="radio" value="yes" name="marvel">Yes</label>
+      <label><input type="radio" value="no" name="marvel">No</label>
+      <label><input type="radio" value="maybe" name="marvel">Maybe</label>
+
+      <p id="question">Where did you discover Marvel? (Check all that apply)</p>
+      <label><input type="checkbox" value="theme-parks">Theme Parks</label>
+      <label><input type="checkbox" value="social-media">Social Media</label>
+      <label><input type="checkbox" value="tv">TV</label>
+      <label><input type="checkbox" value="book-store">Book Store</label>
+
+      <textarea></textarea>
+      <input type="submit" id="submit">
+    </form>
+  </body>
+</html>
+
+** end of index.html **
